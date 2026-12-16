@@ -1,0 +1,35 @@
+# Webb Deep Space — NASA infrared skies, quiet navy surfaces.
+mode = "dark"
+
+accent = "#8ABCEB"
+selection = "#293C59"
+muted = "#657590"
+
+splash_accent = "#E5C17D"
+splash_foreground = "#DEE8F5"
+
+background = "#080D18"
+dark_background = "#060A12"
+darker_background = "#03060C"
+lighter_background = "#121E30"
+
+foreground = "#DEE8F5"
+dark_foreground = "#8695AF"
+light_foreground = "#EBF1FA"
+bright_foreground = "#F7FAFF"
+
+red = "#EC949E"
+yellow = "#E5C17D"
+orange = "#E5A474"
+green = "#9FC7AD"
+cyan = "#83CFD5"
+blue = "#82ABF2"
+magenta = "#B9A0E8"
+brown = "#B58B6B"
+
+bright_red = "#FFADB5"
+bright_yellow = "#F6D79A"
+bright_green = "#B8E2C4"
+bright_cyan = "#A0E8ED"
+bright_blue = "#A4C9FF"
+bright_magenta = "#D4BBFF"

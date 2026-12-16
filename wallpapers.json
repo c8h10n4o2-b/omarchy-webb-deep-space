@@ -1,0 +1,282 @@
+[
+  {
+    "slug": "cosmic-cliffs",
+    "page": "https://www.nasa.gov/image-detail/webb-uncovers-young-stars-outbursts-carina-nebula-2/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2023/03/stsci-01gkmkkhkk7hr64v5hgx4gms9k_0.png",
+    "nasa_title": "Webb Uncovers Young Stars’ Outbursts in Carina Nebula",
+    "credit": "NASA, ESA, CSA, STScI",
+    "published_size": "1041x604px",
+    "download_url": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2022/07/STScI-01GA6KKWG229B16K4Q38CH3BXS.png",
+    "download_size": [
+      10000,
+      5791
+    ],
+    "native_release_size": [
+      14575,
+      8441
+    ],
+    "release_page": "https://science.nasa.gov/asset/webb/cosmic-cliffs-in-the-carina-nebula-nircam-image/",
+    "number": 1,
+    "title": "Cosmic Cliffs",
+    "instrument": "NIRCam",
+    "file": "01-cosmic-cliffs.jpg",
+    "wallpaper_size": [
+      3840,
+      2160
+    ],
+    "crop_center": [
+      0.5,
+      0.5
+    ],
+    "sha256": "c7d4003a18efdd8da8a1ab6ea9a5548d679a61c3de5b010252b750ac69a4f341"
+  },
+  {
+    "slug": "stephans-quintet",
+    "page": "https://www.nasa.gov/image-detail/amf-stephan_quintet/",
+    "image": "https://images-assets.nasa.gov/image/stephan_quintet/stephan_quintet~large.jpg",
+    "nasa_title": "James Webb Space Telescope Stephan’s Quintet",
+    "credit": "NASA ESA CSA STScI",
+    "published_size": "1920x1840px",
+    "download_url": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2022/07/STScI-01G8H49RQ0E48YDM8WKW9PP5XS.png",
+    "download_size": [
+      10000,
+      9587
+    ],
+    "native_release_size": [
+      12654,
+      12132
+    ],
+    "release_page": "https://science.nasa.gov/asset/webb/stephans-quintet-nircam-and-miri-composite-image/",
+    "number": 2,
+    "title": "Stephan’s Quintet",
+    "instrument": "NIRCam + MIRI",
+    "file": "02-stephans-quintet.jpg",
+    "wallpaper_size": [
+      3840,
+      2160
+    ],
+    "crop_center": [
+      0.5,
+      0.44
+    ],
+    "sha256": "0de0c8b7df834f7472dba823c12b6858ceddeec61ee55a4e886dd10b2fe6fc99"
+  },
+  {
+    "slug": "horsehead-nebula",
+    "page": "https://www.nasa.gov/image-detail/stsci-01hv4cg0eacm1mc07e10x19knx/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2024/04/stsci-01hv4cg0eacm1mc07e10x19knx.png",
+    "nasa_title": "The Horse’s Mane",
+    "credit": "NASA, ESA, CSA, K. Misselt (University of Arizona) and A. Abergel (IAS/University Paris-Saclay, CNRS)",
+    "published_size": "4159x4187px",
+    "download_url": "https://www.nasa.gov/wp-content/uploads/2024/04/stsci-01hv4cg0eacm1mc07e10x19knx.png?w=3840",
+    "download_size": [
+      3840,
+      3865
+    ],
+    "number": 3,
+    "title": "Horsehead Nebula",
+    "instrument": "NIRCam",
+    "file": "03-horsehead-nebula.jpg",
+    "wallpaper_size": [
+      3840,
+      2160
+    ],
+    "crop_center": [
+      0.5,
+      0.66
+    ],
+    "sha256": "29592d50b2d649d11fc26ca621a7339894f795431d44976a8f3d2a21155a1a32"
+  },
+  {
+    "slug": "pillars-of-creation",
+    "page": "https://www.nasa.gov/image-detail/webb-reveals-new-details-pillars-of-creation-2/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2023/03/stsci-01gfnn3pwjmy4rqxkz585bc4qh.png",
+    "nasa_title": "Webb Reveals New Details in Pillars of Creation",
+    "credit": "NASA, ESA, CSA, STScI; Joseph DePasquale (STScI), Anton M. Koekemoer (STScI), Alyssa Pagan (STScI).",
+    "published_size": "1041x1803px",
+    "download_url": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2022/10/STScI-01GFRYYRTCTMX197BY86MBFCR9.png",
+    "download_size": [
+      1987,
+      1817
+    ],
+    "native_release_size": [
+      1987,
+      1817
+    ],
+    "release_page": "https://science.nasa.gov/asset/webb/pillars-of-creation-miri-image/",
+    "number": 4,
+    "title": "Pillars of Creation",
+    "instrument": "MIRI",
+    "file": "04-pillars-of-creation.jpg",
+    "wallpaper_size": [
+      1920,
+      1080
+    ],
+    "crop_center": [
+      0.5,
+      0.35
+    ],
+    "sha256": "b05e7a12336f69e525492f4db0de0e694436e16e74a695fad7f65e061ffb698f"
+  },
+  {
+    "slug": "penguin-and-egg",
+    "page": "https://www.nasa.gov/image-detail/stsci-01j06y2cnayapkbw5ekm4s94xj/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2024/07/stsci-01j06y2cnayapkbw5ekm4s94xj.png",
+    "nasa_title": "The Penguin and the Egg",
+    "credit": "NASA, ESA, CSA, STScI",
+    "published_size": "4280x5977px",
+    "download_url": "https://www.nasa.gov/wp-content/uploads/2024/07/stsci-01j06y2cnayapkbw5ekm4s94xj.png?w=3840",
+    "download_size": [
+      3840,
+      5362
+    ],
+    "number": 5,
+    "title": "The Penguin & the Egg",
+    "instrument": "NIRCam + MIRI",
+    "file": "05-penguin-and-egg.jpg",
+    "wallpaper_size": [
+      3840,
+      2160
+    ],
+    "crop_center": [
+      0.5,
+      0.45
+    ],
+    "sha256": "54f3a0f10ef5bb5705f7351e488329454abf9be2258cd37443fe78ff8db53910"
+  },
+  {
+    "slug": "sagittarius-c",
+    "page": "https://www.nasa.gov/image-detail/stsci-01hf7p3b6pw5ds5n9m9xd1ey27/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2023/11/stsci-01hf7p3b6pw5ds5n9m9xd1ey27.png",
+    "nasa_title": "Seeing Sagittarius C in a New Light",
+    "credit": "NASA, ESA, CSA, STScI, and S. Crowe (University of Virginia)",
+    "published_size": "5733x2169px",
+    "download_url": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2023/11/STScI-01HF7P3B6PW5DS5N9M9XD1EY27.png",
+    "download_size": [
+      5733,
+      2169
+    ],
+    "native_release_size": [
+      5733,
+      2169
+    ],
+    "release_page": "https://science.nasa.gov/asset/webb/sagittarius-c-nircam-image/",
+    "number": 6,
+    "title": "Sagittarius C",
+    "instrument": "NIRCam",
+    "file": "06-sagittarius-c.jpg",
+    "wallpaper_size": [
+      3840,
+      2160
+    ],
+    "crop_center": [
+      0.48,
+      0.5
+    ],
+    "sha256": "e42ca2463712c9ca0e519706c130e3a46faf12ced6db2697925c71ed3a5c8e68"
+  },
+  {
+    "slug": "ngc-604",
+    "page": "https://www.nasa.gov/image-detail/stsci-01hqnvf0hhrf5hh4hkh8s9c83x/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2024/04/stsci-01hqnvf0hhrf5hh4hkh8s9c83x.png",
+    "nasa_title": "Looking Beyond the Veil",
+    "credit": "NASA, ESA, CSA, STScI",
+    "published_size": "4159x3374px",
+    "download_url": "https://www.nasa.gov/wp-content/uploads/2024/04/stsci-01hqnvf0hhrf5hh4hkh8s9c83x.png?w=3840",
+    "download_size": [
+      3840,
+      3115
+    ],
+    "number": 7,
+    "title": "NGC 604",
+    "instrument": "NIRCam",
+    "file": "07-ngc-604.jpg",
+    "wallpaper_size": [
+      3840,
+      2160
+    ],
+    "crop_center": [
+      0.5,
+      0.5
+    ],
+    "sha256": "558034162bcdc9717d5eb1872963c47c2b881b81cc4ccff31b3ad46915934249"
+  },
+  {
+    "slug": "ngc-1333",
+    "page": "https://www.nasa.gov/image-detail/53951942710-9389759151-o/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2024/09/53951942710-9389759151-o.png",
+    "nasa_title": "A Starry View",
+    "credit": "ESA/Webb, NASA & CSA, A. Scholz, K. Muzic, A. Langeveld, R. Jayawardhana",
+    "published_size": "4000x3271px",
+    "download_url": "https://www.nasa.gov/wp-content/uploads/2024/09/53951942710-9389759151-o.png?w=3840",
+    "download_size": [
+      3839,
+      3140
+    ],
+    "number": 8,
+    "title": "NGC 1333",
+    "instrument": "NIRCam",
+    "file": "08-ngc-1333.jpg",
+    "wallpaper_size": [
+      2560,
+      1440
+    ],
+    "crop_center": [
+      0.5,
+      0.5
+    ],
+    "sha256": "66f76b88dcf7bb6b0b783a3fbf7540f183cb3c71b791c02907857aab1b7f5741"
+  },
+  {
+    "slug": "ngc-602",
+    "page": "https://www.nasa.gov/image-detail/ngc-602-webb-image/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2024/12/ngc602.jpg",
+    "nasa_title": "NASA Missions Spot Cosmic ‘Wreath’ Displaying Stellar Circle of Life",
+    "credit": "X-ray: NASA/CXC; Infrared: ESA/Webb, NASA & CSA, P. Zeilder, E.Sabbi, A. Nota, M. Zamani; Image Processing: NASA/CXC/SAO/L. Frattare and K. Arcand",
+    "published_size": "5332x4622px",
+    "download_url": "https://www.nasa.gov/wp-content/uploads/2024/12/ngc602.jpg?w=3840",
+    "download_size": [
+      3840,
+      3328
+    ],
+    "number": 9,
+    "title": "NGC 602",
+    "instrument": "Webb + Chandra composite",
+    "file": "09-ngc-602.jpg",
+    "wallpaper_size": [
+      3840,
+      2160
+    ],
+    "crop_center": [
+      0.5,
+      0.5
+    ],
+    "sha256": "1136ed4433afd8472e23cfb75dad418ca72cd040bc87ebf1d8a451f2b287a6e6"
+  },
+  {
+    "slug": "cassiopeia-a",
+    "page": "https://www.nasa.gov/image-detail/53389652123-d38edbe3d7-o/",
+    "image": "https://www.nasa.gov/wp-content/uploads/2023/12/53389652123-d38edbe3d7-o.png",
+    "nasa_title": "Webb Sheds Light on an Exploded Star",
+    "credit": "NASA, ESA, CSA, STScI, D. Milisavljevic (Purdue University), T. Temim (Princeton University), I. De Looze (University of Gent)",
+    "published_size": "11694x13392px",
+    "download_url": "https://www.nasa.gov/wp-content/uploads/2023/12/53389652123-d38edbe3d7-o.png?w=3840",
+    "download_size": [
+      3840,
+      4397
+    ],
+    "number": 10,
+    "title": "Cassiopeia A",
+    "instrument": "NIRCam",
+    "file": "10-cassiopeia-a.jpg",
+    "wallpaper_size": [
+      3840,
+      2160
+    ],
+    "crop_center": [
+      0.5,
+      0.5
+    ],
+    "sha256": "7297f8ea51fa0ced1e0524e35bef00935a66dd1c0c438f87181926535358bac8"
+  }
+]
