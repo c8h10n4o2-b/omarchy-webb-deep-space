@@ -164,7 +164,7 @@
     "number": 6,
     "title": "Sagittarius C",
     "instrument": "NIRCam",
-    "file": "06-sagittarius-c.jpg",
+    "file": "06-sagittarius-c.webp",
     "wallpaper_size": [
       3840,
       2160
@@ -173,7 +173,7 @@
       0.48,
       0.5
     ],
-    "sha256": "e42ca2463712c9ca0e519706c130e3a46faf12ced6db2697925c71ed3a5c8e68"
+    "sha256": "c49ae5f9d960a37ae62d47e2c4a13722c54041ebc08d9b625b9e50f16dd9ccc6"
   },
   {
     "slug": "ngc-604",
@@ -190,7 +190,7 @@
     "number": 7,
     "title": "NGC 604",
     "instrument": "NIRCam",
-    "file": "07-ngc-604.jpg",
+    "file": "07-ngc-604.webp",
     "wallpaper_size": [
       3840,
       2160
@@ -199,7 +199,7 @@
       0.5,
       0.5
     ],
-    "sha256": "558034162bcdc9717d5eb1872963c47c2b881b81cc4ccff31b3ad46915934249"
+    "sha256": "7c08b74d83634956a81a3154150e01a322572850567aff41d5166892be8711c6"
   },
   {
     "slug": "ngc-1333",
@@ -268,7 +268,7 @@
     "number": 10,
     "title": "Cassiopeia A",
     "instrument": "NIRCam",
-    "file": "10-cassiopeia-a.jpg",
+    "file": "10-cassiopeia-a.webp",
     "wallpaper_size": [
       3840,
       2160
@@ -277,6 +277,6 @@
       0.5,
       0.5
     ],
-    "sha256": "7297f8ea51fa0ced1e0524e35bef00935a66dd1c0c438f87181926535358bac8"
+    "sha256": "4aed51c70a4ddce8c8b1c5f2623279a360f0b4953cf7532a567f47a2542cc0c9"
   }
 ]
